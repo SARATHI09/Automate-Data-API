@@ -1,0 +1,174 @@
+
+======================
+REQUEST for CYPBEK1555:
+{'supplier': 'Ezbon Global Sourcing', 'company': 'Kaynes Technology - 02', 'currency': 'INR', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'CYPBEK1555', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 1301BA300121N:
+{'supplier': 'Future Electronics Inc', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': '1301BA300121N', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 110-000054-0:
+{'supplier': 'Mouser Electronics', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': '110-000054-0', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for SARBEK1150:
+{'supplier': 'Mouser Electronics', 'company': 'Kaynes Technology - 06', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'SARBEK1150', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 53503320-2:
+{'supplier': 'Mouser Electronics', 'company': 'Kaynes Technology - 02', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': '53503320-2', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 99880-00020:
+{'supplier': 'Toyota Tsusho Nexty Electronics Singapore Pte Ltd', 'company': 'Kaynes Technology - 07', 'currency': 'JPY', 'schedule_date': '2025-12-09', 'items': [{'item_code': '99880-00020', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 99880-00020:
+{'supplier': 'Toyota Tsusho Nexty Electronics Singapore Pte Ltd', 'company': 'Kaynes Technology - 01', 'currency': 'JPY', 'schedule_date': '2025-12-09', 'items': [{'item_code': '99880-00020', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 99880-00020:
+{'supplier': 'Toyota Tsusho Nexty Electronics Singapore Pte Ltd', 'company': 'Kaynes Technology - 01', 'currency': 'JPY', 'schedule_date': '2025-12-09', 'items': [{'item_code': '99880-00020', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for Z241000770000:
+{'supplier': 'Avnet Asia Pte Ltd', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'Z241000770000', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for ROTBEK226:
+{'supplier': 'Future Electronics Inc', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'ROTBEK226', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for ROTBEK226:
+{'supplier': 'Future Electronics Inc', 'company': 'Kaynes Technology - 07', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'ROTBEK226', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 1301BEP00240N:
+{'supplier': 'Future Electronics Inc', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': '1301BEP00240N', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 617280447:
+{'supplier': 'Samtec Asia Pacific Pte Ltd.', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 617280447, 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for A2V00002138038:
+{'supplier': 'Samtec Asia Pacific Pte Ltd.', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'A2V00002138038', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 617280433:
+{'supplier': 'Samtec Asia Pacific Pte Ltd.', 'company': 'Kaynes Technology - 02', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 617280433, 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for A2V00002137874:
+{'supplier': 'Samtec Asia Pacific Pte Ltd.', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'A2V00002137874', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 617280434:
+{'supplier': 'Samtec Asia Pacific Pte Ltd.', 'company': 'Kaynes Technology - 02', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 617280434, 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 618150743:
+{'supplier': 'Arrow Electronics Asia(S) Pte Ltd', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 618150743, 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for 194604-119:
+{'supplier': 'Future Electronics Inc', 'company': 'Kaynes Technology - 02', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': '194604-119', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for LATBEK185:
+{'supplier': 'Mouser Electronics', 'company': 'Kaynes Technology - 06', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'LATBEK185', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+
+======================
+REQUEST for N005964:
+{'supplier': 'Arrow Electronics Asia(S) Pte Ltd', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'N005964', 'qty': 1}]}
+RESPONSE:
+{"exception":"frappe.exceptions.AuthenticationError","exc_type":"AuthenticationError","exc":"[\"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 102, in application\\n    validate_auth()\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 621, in validate_auth\\n    validate_auth_via_api_keys(authorization_header)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 687, in validate_auth_via_api_keys\\n    validate_api_key_secret(api_key, api_secret, authorization_source)\\n  File \\\"apps/frappe/frappe/auth.py\\\", line 707, in validate_api_key_secret\\n    raise frappe.AuthenticationError\\nfrappe.exceptions.AuthenticationError\\n\"]"}
+======================
+
+2025-12-09T12:22:24.678357Z - REQUEST for CYPBEK1555: {'supplier': 'Ezbon Global Sourcing', 'company': 'Kaynes Technology - 02', 'currency': 'INR', 'project': 'Cypress - KT-02', 'tc_name': 'Quotation', 'terms': 'Quotation', 'schedule_date': '2025-12-09', 'items': [{'item_code': 'CYPBEK1555', 'qty': 1, 'cost_center': 'Kaynes Technology - KT'}]}
+2025-12-09T12:22:24.679521Z - RESPONSE status 417: {"exception":"frappe.exceptions.ValidationError: Cost Center: <strong>Kaynes Technology - KT</strong> does not belong to the Company: Kaynes Technology - 02","exc_type":"ValidationError","exc":"[\"dimensions ['Project', 'Cost Center']\", \"dimension_list ['Project', 'Cost Center']\", \"dimension Project\", \"not child\", \"dimension_value Cypress - KT-02\", \"company Kaynes Technology - 02\", \"self.company Kaynes Technology - 02\", \"dimension Cost Center\", \"not child\", \"dimension_value None\", \"child PurchaseOrderItem(j83u0ub08s)\", \"dimension_list ['Project', 'Cost Center']\", \"dimension Project\", \"child PurchaseOrderItem(j83u0ub08s)\", \"dimension_value None\", \"dimension Cost Center\", \"child PurchaseOrderItem(j83u0ub08s)\", \"dimension_value Kaynes Technology - KT\", \"company Kaynes Technology\", \"self.company Kaynes Technology - 02\", \"throwing Cost Center Kaynes Technology - KT Kaynes Technology - 02\", \"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 115, in application\\n    response = frappe.api.handle(request)\\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/api/__init__.py\\\", line 50, in handle\\n    data = endpoint(**arguments)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/api/v1.py\\\", line 42, in create_doc\\n    return frappe.new_doc(doctype, **data).insert()\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 309, in insert\\n    self.run_before_save_methods()\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1140, in run_before_save_methods\\n    self.run_method(\\\"validate\\\")\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1011, in run_method\\n    out = Document.hook(fn)(self, *args, **kwargs)\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1371, in composer\\n    return composed(self, method, *args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1353, in runner\\n    add_to_return_value(self, fn(self, *args, **kwargs))\\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1008, in fn\\n    return method_object(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/kaynes/kaynes/kaynes_buying/custom.py\\\", line 136, in validate\\n    super(CustomPurchaseOrder, self).validate()\\n  File \\\"apps/erpnext/erpnext/buying/doctype/purchase_order/purchase_order.py\\\", line 200, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/buying_controller.py\\\", line 33, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/subcontracting_controller.py\\\", line 59, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/stock_controller.py\\\", line 52, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 307, in validate\\n    self.validate_company_in_accounting_dimension()\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 461, in validate_company_in_accounting_dimension\\n    self.validate_company(dimension_list, child)\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 480, in validate_company\\n    frappe.throw(\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 609, in throw\\n    msgprint(\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 574, in msgprint\\n    _raise_exception()\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 525, in _raise_exception\\n    raise exc\\nfrappe.exceptions.ValidationError: Cost Center: <strong>Kaynes Technology - KT</strong> does not belong to the Company: Kaynes Technology - 02\\n\"]","_server_messages":"[\"{\\\"message\\\": \\\"Cost Center: <strong>Kaynes Technology - KT</strong> does not belong to the Company: Kaynes Technology - 02\\\", \\\"title\\\": \\\"Message\\\", \\\"indicator\\\": \\\"red\\\", \\\"raise_exception\\\": 1, \\\"__frappe_exc_id\\\": \\\"e945244bf2d3fd48b143a937ebdde03058751c50708c5c4f3c05dcdf\\\"}\"]"}
+2025-12-09T12:22:25.373720Z - REQUEST for 1301BA300121N: {'supplier': 'Future Electronics Inc', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'project': 'Cypress - KT-02', 'tc_name': 'Quotation', 'terms': 'Quotation', 'schedule_date': '2025-12-09', 'items': [{'item_code': '1301BA300121N', 'qty': 1, 'cost_center': 'Kaynes Technology - KT'}]}
+2025-12-09T12:22:25.374108Z - RESPONSE status 417: {"exception":"frappe.exceptions.ValidationError: Project: <strong>Cypress - KT-02</strong> does not belong to the Company: Kaynes Technology - 01","exc_type":"ValidationError","exc":"[\"dimensions ['Project', 'Cost Center']\", \"dimension_list ['Project', 'Cost Center']\", \"dimension Project\", \"not child\", \"dimension_value Cypress - KT-02\", \"company Kaynes Technology - 02\", \"self.company Kaynes Technology - 01\", \"throwing Project Cypress - KT-02 Kaynes Technology - 01\", \"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 115, in application\\n    response = frappe.api.handle(request)\\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/api/__init__.py\\\", line 50, in handle\\n    data = endpoint(**arguments)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/api/v1.py\\\", line 42, in create_doc\\n    return frappe.new_doc(doctype, **data).insert()\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 309, in insert\\n    self.run_before_save_methods()\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1140, in run_before_save_methods\\n    self.run_method(\\\"validate\\\")\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1011, in run_method\\n    out = Document.hook(fn)(self, *args, **kwargs)\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1371, in composer\\n    return composed(self, method, *args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1353, in runner\\n    add_to_return_value(self, fn(self, *args, **kwargs))\\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1008, in fn\\n    return method_object(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/kaynes/kaynes/kaynes_buying/custom.py\\\", line 136, in validate\\n    super(CustomPurchaseOrder, self).validate()\\n  File \\\"apps/erpnext/erpnext/buying/doctype/purchase_order/purchase_order.py\\\", line 200, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/buying_controller.py\\\", line 33, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/subcontracting_controller.py\\\", line 59, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/stock_controller.py\\\", line 52, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 307, in validate\\n    self.validate_company_in_accounting_dimension()\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 458, in validate_company_in_accounting_dimension\\n    self.validate_company(dimension_list)\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 480, in validate_company\\n    frappe.throw(\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 609, in throw\\n    msgprint(\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 574, in msgprint\\n    _raise_exception()\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 525, in _raise_exception\\n    raise exc\\nfrappe.exceptions.ValidationError: Project: <strong>Cypress - KT-02</strong> does not belong to the Company: Kaynes Technology - 01\\n\"]","_server_messages":"[\"{\\\"message\\\": \\\"Project: <strong>Cypress - KT-02</strong> does not belong to the Company: Kaynes Technology - 01\\\", \\\"title\\\": \\\"Message\\\", \\\"indicator\\\": \\\"red\\\", \\\"raise_exception\\\": 1, \\\"__frappe_exc_id\\\": \\\"cff2d13be33c2b959781d79143ec85271e0c04b656db819cbb7ac323\\\"}\"]"}
+2025-12-09T12:22:26.396375Z - REQUEST for 110-000054-0: {'supplier': 'Mouser Electronics', 'company': 'Kaynes Technology - 01', 'currency': 'USD', 'project': 'Cypress - KT-02', 'tc_name': 'Quotation', 'terms': 'Quotation', 'schedule_date': '2025-12-09', 'items': [{'item_code': '110-000054-0', 'qty': 1, 'cost_center': 'Kaynes Technology - KT'}]}
+2025-12-09T12:22:26.396681Z - RESPONSE status 417: {"exception":"frappe.exceptions.ValidationError: Project: <strong>Cypress - KT-02</strong> does not belong to the Company: Kaynes Technology - 01","exc_type":"ValidationError","exc":"[\"dimensions ['Project', 'Cost Center']\", \"dimension_list ['Project', 'Cost Center']\", \"dimension Project\", \"not child\", \"dimension_value Cypress - KT-02\", \"company Kaynes Technology - 02\", \"self.company Kaynes Technology - 01\", \"throwing Project Cypress - KT-02 Kaynes Technology - 01\", \"Traceback (most recent call last):\\n  File \\\"apps/frappe/frappe/app.py\\\", line 115, in application\\n    response = frappe.api.handle(request)\\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/api/__init__.py\\\", line 50, in handle\\n    data = endpoint(**arguments)\\n           ^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/api/v1.py\\\", line 42, in create_doc\\n    return frappe.new_doc(doctype, **data).insert()\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 309, in insert\\n    self.run_before_save_methods()\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1140, in run_before_save_methods\\n    self.run_method(\\\"validate\\\")\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1011, in run_method\\n    out = Document.hook(fn)(self, *args, **kwargs)\\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1371, in composer\\n    return composed(self, method, *args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1353, in runner\\n    add_to_return_value(self, fn(self, *args, **kwargs))\\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/frappe/frappe/model/document.py\\\", line 1008, in fn\\n    return method_object(*args, **kwargs)\\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"apps/kaynes/kaynes/kaynes_buying/custom.py\\\", line 136, in validate\\n    super(CustomPurchaseOrder, self).validate()\\n  File \\\"apps/erpnext/erpnext/buying/doctype/purchase_order/purchase_order.py\\\", line 200, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/buying_controller.py\\\", line 33, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/subcontracting_controller.py\\\", line 59, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/stock_controller.py\\\", line 52, in validate\\n    super().validate()\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 307, in validate\\n    self.validate_company_in_accounting_dimension()\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 458, in validate_company_in_accounting_dimension\\n    self.validate_company(dimension_list)\\n  File \\\"apps/erpnext/erpnext/controllers/accounts_controller.py\\\", line 480, in validate_company\\n    frappe.throw(\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 609, in throw\\n    msgprint(\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 574, in msgprint\\n    _raise_exception()\\n  File \\\"apps/frappe/frappe/__init__.py\\\", line 525, in _raise_exception\\n    raise exc\\nfrappe.exceptions.ValidationError: Project: <strong>Cypress - KT-02</strong> does not belong to the Company: Kaynes Technology - 01\\n\"]","_server_messages":"[\"{\\\"message\\\": \\\"Project: <strong>Cypress - KT-02</strong> does not belong to the Company: Kaynes Technology - 01\\\", \\\"title\\\": \\\"Message\\\", \\\"indicator\\\": \\\"red\\\", \\\"raise_exception\\\": 1, \\\"__frappe_exc_id\\\": \\\"325f29045af65d4b399168f867acaefe5b17c760013f6fbe1d3c5f95\\\"}\"]"}
